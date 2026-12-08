@@ -1,0 +1,265 @@
+/* ===== ATTENDANCE TAB STYLES ===== */
+
+.attendance-section {
+  padding: 0 35px 35px;
+}
+
+.att-subtitle {
+  margin: 4px 0 0;
+  color: #718096;
+  font-size: 14px;
+}
+
+.stat-subtext {
+  margin: 6px 0 0;
+  font-size: 12px;
+  color: #718096;
+}
+
+.att-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.attendance-section .att-btn-secondary {
+  background: #ffffff;
+  color: #4c51bf;
+  border: 2px solid #cbd5e0;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: none;
+  margin-top: 0;
+}
+
+.attendance-section .att-btn-secondary:hover:not(:disabled) {
+  border-color: #667eea;
+  background: #f7fafc;
+  transform: translateY(-1px);
+}
+
+.attendance-section .att-btn-secondary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.att-filter-bar {
+  background: #ffffff;
+  padding: 20px 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+  align-items: end;
+}
+
+.att-filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.att-filter-group label {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: #4a5568;
+}
+
+.att-date-controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.attendance-section .att-input,
+.attendance-section .att-select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #2d3748;
+  background: #ffffff;
+  font-family: inherit;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.attendance-section .att-input:focus,
+.attendance-section .att-select:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.12);
+}
+
+.attendance-section .att-input:disabled {
+  background: #f7fafc;
+  color: #a0aec0;
+  cursor: not-allowed;
+}
+
+.attendance-section .att-pill-btn {
+  white-space: nowrap;
+  padding: 10px 12px;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  background: #f7fafc;
+  color: #4a5568;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 0;
+  box-shadow: none;
+  transition: all 0.2s ease;
+}
+
+.attendance-section .att-pill-btn.active {
+  background: #667eea;
+  border-color: #667eea;
+  color: #ffffff;
+}
+
+.att-form-error {
+  margin: 0 0 16px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #fee2e2;
+  color: #991b1b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.att-table-wrapper {
+  overflow-x: auto;
+}
+
+.att-emp-name {
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.att-emp-role {
+  font-size: 12px;
+  color: #718096;
+  font-weight: 400;
+}
+
+.att-hours-pill {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: #edf2f7;
+  color: #2d3748;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.att-notes-cell {
+  max-width: 190px;
+  color: #718096;
+  font-size: 13px;
+}
+
+.status-badge.att-badge-present {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.status-badge.att-badge-late {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status-badge.att-badge-half {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.status-badge.att-badge-absent {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.status-badge.att-badge-leave {
+  background: #ede9fe;
+  color: #5b21b6;
+}
+
+.att-row-actions {
+  flex-wrap: nowrap;
+  align-items: center;
+}
+
+.attendance-section .att-quick-btn {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 0;
+  box-shadow: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.attendance-section .att-quick-btn.present {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.attendance-section .att-quick-btn.late {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.attendance-section .att-quick-btn.absent {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.attendance-section .att-quick-btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(0.95);
+}
+
+.att-empty-state {
+  text-align: center;
+  padding: 36px 20px !important;
+  color: #718096;
+}
+
+.att-empty-state p {
+  margin: 0 0 14px;
+}
+
+@media (max-width: 768px) {
+  .attendance-section {
+    padding: 0 15px 25px;
+  }
+
+  .att-date-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .att-header-actions {
+    width: 100%;
+  }
+
+  .attendance-section .att-btn-secondary,
+  .attendance-section .btn-add-employee {
+    flex: 1;
+  }
+}
